@@ -1,0 +1,147 @@
+{
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "Jonathan",
+      "age": 34,
+      "daily_rate": 250000.0,
+      "weight_kg": 70,
+      "height_cm": 175,
+      "triage": "STABIL",
+      "medical_history": [
+        "[Admin] Pemeriksaan awal pendaftaran"
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "name": "Deflo",
+      "age": 52,
+      "daily_rate": 300000.0,
+      "weight_kg": 88,
+      "height_cm": 168,
+      "triage": "STABIL",
+      "medical_history": [
+        "[Admin] Pemeriksaan awal pendaftaran"
+      ]
+    },
+    {
+      "patient_id": "P003",
+      "name": "Rifky",
+      "age": 27,
+      "daily_rate": 250000.0,
+      "weight_kg": 62,
+      "height_cm": 170,
+      "triage": "STABIL",
+      "medical_history": [
+        "[Admin] Pemeriksaan awal pendaftaran"
+      ]
+    }
+  ],
+  "staff": [
+    {
+      "type": "doctor",
+      "staff_id": "D01",
+      "name": "Jessica",
+      "specialization": "Umum"
+    },
+    {
+      "type": "doctor",
+      "staff_id": "D02",
+      "name": "Kevin",
+      "specialization": "Bedah"
+    },
+    {
+      "type": "nurse",
+      "staff_id": "N01",
+      "name": "Cinta",
+      "unit": "Bangsal"
+    }
+  ],
+  "wards": [
+    {
+      "ward_id": "W01",
+      "name": "Mawar (Rawat Umum)",
+      "capacity": 4,
+      "rate_factor": 1.0,
+      "occupied": 0,
+      "equipment": [
+        {
+          "name": "Tensimeter Digital",
+          "kind": "TENSI",
+          "in_use": false
+        },
+        {
+          "name": "Konsentrator Oksigen",
+          "kind": "OKSIGEN",
+          "in_use": false
+        },
+        {
+          "name": "Konsentrator Oksigen",
+          "kind": "OKSIGEN",
+          "in_use": false
+        }
+      ]
+    },
+    {
+      "ward_id": "W02",
+      "name": "Melati (VIP)",
+      "capacity": 2,
+      "rate_factor": 2.0,
+      "occupied": 0,
+      "equipment": [
+        {
+          "name": "Konsentrator Oksigen",
+          "kind": "OKSIGEN",
+          "in_use": false
+        }
+      ]
+    },
+    {
+      "ward_id": "W03",
+      "name": "ICU",
+      "capacity": 2,
+      "rate_factor": 3.5,
+      "occupied": 0,
+      "equipment": [
+        {
+          "name": "Ventilator A",
+          "kind": "VENTILATOR",
+          "in_use": false
+        },
+        {
+          "name": "Ventilator B",
+          "kind": "VENTILATOR",
+          "in_use": false
+        },
+        {
+          "name": "Monitor Jantung",
+          "kind": "MONITOR",
+          "in_use": false
+        }
+      ]
+    },
+    {
+      "ward_id": "W04",
+      "name": "IGD",
+      "capacity": 3,
+      "rate_factor": 1.5,
+      "occupied": 0,
+      "equipment": [
+        {
+          "name": "Defibrillator",
+          "kind": "DEFIB",
+          "in_use": false
+        },
+        {
+          "name": "EKG",
+          "kind": "EKG",
+          "in_use": false
+        }
+      ]
+    }
+  ],
+  "admissions": [],
+  "audit_log": [
+    "2026-12-07 02:23:05 | Data awal rumah sakit dibuat"
+  ]
+}
